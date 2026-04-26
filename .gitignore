@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 주피터 노트북 체크포인트
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# 학습 결과물 (용량이 커서 git에 포함하지 않음)
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# 데이터셋 (용량이 매우 커서 git에 포함하지 않음)
+data/Kvasir-SEG/
+data/CVC-ClinicDB/
+data/CVC-ColonDB/
+data/ETIS-LaribPolypDB/
+data/Custom/
+
+# 환경 설정
+.env
+*.env
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 로그
+*.log
+logs/
+runs/
